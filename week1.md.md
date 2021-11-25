@@ -5,6 +5,7 @@ CHIP Not {
     OUT out;
 
     PARTS:
+    // Put your code here:
     Nand(a=in, b=in, out=out);
 }
 ```
@@ -16,9 +17,10 @@ CHIP And {
     OUT out;
 
     PARTS:
-    Nand(a=a, b=b, out=AnandB);
-    Nand(a=AnandB, b=AnandB, out=out);
+    Nand(a=a,b=b,out=ab);
+    Not(in=ab,out=out);
 }
+
 ```
 
 ## Or
@@ -28,10 +30,12 @@ CHIP Or {
     OUT out;
 
     PARTS:
-    Not(in=a, out=nota);
-    Not(in=b, out=notb);
-    Nand(a=nota, b=notb, out=out);    
+    // Put your code here:
+    Not(in = a, out = Nota);
+    Not(in = b, out = Notb);
+    Nand(a = Nota, b = Notb , out = out);
 }
+
 ```
 ## Xor
 ```code
@@ -40,9 +44,12 @@ CHIP Xor {
     OUT out;
 
     PARTS:
-    Nand (a=a, b=b, out= AnandB);
-    Or   (a=a, b=b, out= AorB);
-    And  (a=AnandB, b=AorB, out=out);
+    // Put your code here:
+    Not(in = a , out = Nota);
+    Not(in = b , out = Notb);
+    And(a = Nota, b = b, out = NotaAndb);
+    And(a = a, b = Notb, out = aAndNotb);
+    Or(a = NotaAndb, b = aAndNotb , out = out);
 }
 ```
 
@@ -53,10 +60,11 @@ CHIP Mux {
     OUT out;
 
     PARTS:
-		Not(in=sel, out=nsel);
-		And(a=a, b=nsel, out=o1);
-		And(a=b, b=sel, out=o2);
-		Or(a=o1, b=o2, out=out);
+    // Put your code here:
+    And(a = b, b = sel, out = bAndsel);
+    Not(in = sel , out = Notsel);
+    And(a = Notsel, b = a, out = NotselAnda);
+    Or(a = bAndsel , b = NotselAnda, out = out);
 }
 ```
 
@@ -67,9 +75,11 @@ CHIP DMux {
     OUT a, b;
 
     PARTS:
-    Not(in=sel, out=nsel);
-    And(a=nsel, b=in, out=a);
-    And(a=sel,  b=in, out=b);
+    // Put your code here:
+    And(a = in, b = sel, out = b);
+    Not(in = sel , out = Notsel);
+    And(a = Notsel, b = in, out = a);
 }
+
 
 ```
