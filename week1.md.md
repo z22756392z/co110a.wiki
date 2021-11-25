@@ -1,5 +1,5 @@
 ## Not
-
+```code
 CHIP Not {
     IN in;
     OUT out;
@@ -7,3 +7,4 @@ CHIP Not {
     PARTS:
     Nand(a=in, b=in, out=out);
 }
+```
