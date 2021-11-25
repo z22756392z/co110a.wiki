@@ -177,5 +177,6 @@ CHIP DMux8Way {
 }
 
 ```
-
+## 七段顯示器
 ![image](https://github.com/z22756392z/co110a/blob/master/260508388_1461419634257191_8481865276083260367_n.jpg)
+
