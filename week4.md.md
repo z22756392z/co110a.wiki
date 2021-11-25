@@ -62,3 +62,5 @@ CHIP ALU {
    Not(in = NotZr, out = zr);
 }
 ```
+
+![image](https://github.com/z22756392z/co110a/blob/master/image/259198043_948271169118514_2558342136610410777_n.jpg)
