@@ -63,3 +63,5 @@ CHIP RAM8 {
     Mux8Way16(a = reg1, b = reg2, c = reg3, d = reg4 , e = reg5, f = reg6, g = reg7, h = reg8, sel = address , out = out);
 }
 ```
+
+![image](https://github.com/z22756392z/co110a/blob/master/image/260158703_920935825213672_8309340537209613676_n.jpg)
