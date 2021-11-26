@@ -81,3 +81,19 @@ CHIP RAM16K {
     Mux4Way16(a = r1, b= r2, c=r3,d=r4,sel = address[0..1], out = out);
 }
 ```
+
+## PC
+```code
+CHIP PC {
+    IN in[16],load,inc,reset;
+    OUT out[16];
+
+    PARTS:
+    // Put your code here:
+    Register(in=lastOut,load=true,out=out,out=out2);
+    Inc16(in=out2,out=incOut);
+    Mux16(a=out2,b=incOut,sel=inc,out=incMuxOut);
+    Mux16(a=incMuxOut,b=in,sel=load,out=loadOut);
+    Mux16(a=loadOut,b=false,sel=reset,out=lastOut);
+}
+```
