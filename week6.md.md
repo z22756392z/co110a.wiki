@@ -78,6 +78,6 @@ CHIP RAM16K {
     RAM4K(in = in , load = c, address = address[2..13], out = r3);
     RAM4K(in = in , load = d, address = address[2..13], out = r4);
     
-    Mux8Way16(a = r1, b= r2, c=r3,d=r4,sel = address[0..2], out = out);
+    Mux4Way16(a = r1, b= r2, c=r3,d=r4,sel = address[0..1], out = out);
 }
 ```
