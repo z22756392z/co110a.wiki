@@ -11,3 +11,5 @@
 * [week6](week6.md)
 
 * [week7](week7.md)
+
+* [week9](week9.md)
