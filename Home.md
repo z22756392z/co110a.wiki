@@ -14,7 +14,7 @@
 
 * [week7](week7.md)
 
-* [week8](week8.md)
+* [week8](https://github.com/z22756392z/co110a/blob/master/cpu/ReadMe.md)
 
 * [week9](week9.md)
 
