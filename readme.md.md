@@ -1,5 +1,8 @@
 # nand2tetris作業
 
+## 參考資料
+https://www.nand2tetris.org/course
+
 ## 模仿
 
 CPU:
