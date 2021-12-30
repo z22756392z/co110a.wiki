@@ -52,6 +52,11 @@ int mysnprintf (char* s, size_t n, const char * format, ... ){
             case 'c':
             {
                 int arg = va_arg(ap,int);
+                /*use int 'cuz
+                For a variadic function, the compiler doesn't know the types of the parameters corresponding to the , .... For historical reasons, and to 
+                make the compiler's job easier, any corresponding arguments of types narrower than int are promoted to int or to unsigned int, and any 
+                arguments of type float are promoted to double. (This is why printf uses the same format specifiers for either float or double arguments.)
+                Read: https://stackoverflow.com/questions/28054194/char-type-in-va-arg*/
                 *buffer++ = arg;
                 n--;
                 len++;
