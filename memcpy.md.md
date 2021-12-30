@@ -1,3 +1,4 @@
+```c
 //C庫函數 void *memcpy(void *str1, const void *str2, size_t n) 拷貝n個字符從存儲區str2中內存區域到str1。
 #include <stdio.h>
 #include <string.h>
@@ -21,3 +22,5 @@ int main(){
     printf("After memcpy dest = %s", dest);
     return 0;
 }
+
+```
