@@ -14,6 +14,8 @@
 
 * [week7](week7.md)
 
+* [平時作業](homework.md)
+
 * [week8](https://github.com/z22756392z/co110a/blob/master/cpu/ReadMe.md)
 
 * [week9](week9.md)
