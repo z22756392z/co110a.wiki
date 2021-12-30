@@ -11,7 +11,6 @@ After the format parameter, the function expects at least as many additional arg
 #include <stdlib.h>
 
 int mysnprintf (char* s, size_t n, const char * format, ... ){
-    printf("buffersize: %d\n",sizeof(s));
     char* buffer = s;
     char currentChar;
     int len = 0;
@@ -52,11 +51,6 @@ int mysnprintf (char* s, size_t n, const char * format, ... ){
             case 'c':
             {
                 int arg = va_arg(ap,int);
-                /*use int 'cuz
-                For a variadic function, the compiler doesn't know the types of the parameters corresponding to the , .... For historical reasons, and to 
-                make the compiler's job easier, any corresponding arguments of types narrower than int are promoted to int or to unsigned int, and any 
-                arguments of type float are promoted to double. (This is why printf uses the same format specifiers for either float or double arguments.)
-                Read: https://stackoverflow.com/questions/28054194/char-type-in-va-arg*/
                 *buffer++ = arg;
                 n--;
                 len++;
@@ -74,7 +68,7 @@ int mysnprintf (char* s, size_t n, const char * format, ... ){
                 break;
             }
             default:
-                
+
                 break;
             }
         }else{
@@ -92,15 +86,14 @@ int main ()
 {
     char buffer[100];
     int cx, dx;
-    printf("size of bufffer: %d\n",sizeof(buffer));
     cx = mysnprintf (buffer, 100, "The half of %d is %d", 60, 60/2 );
 
     if (cx>=0 && cx<100)      // check returned value
 
         dx = mysnprintf (buffer+cx-1, 100-cx-1, ", and the half of that is %d.", 60/2/2 );
-    
-    // puts(buffer);
-    printf("cx=%d dx=%d\n", cx, dx);
+
+    puts(buffer);
     return 0;
 }
+
 ```
