@@ -1,4 +1,5 @@
 ```c
+//what snprintf do:
 /* int snprintf ( char * s, size_t n, const char * format, ... );
 Write formatted output to sized buffer
 Composes a string with the same text that would be printed if format was used on printf, but instead of being printed, the content is stored as a C string in the buffer pointed by s (taking n as the maximum buffer capacity to fill).
