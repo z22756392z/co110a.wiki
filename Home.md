@@ -18,6 +18,6 @@
 
 * [week9](week9.md)
 
-* [平時作業](homework.md)
+* [平時作業](https://github.com/z22756392z/co110a/blob/master/ALU.png)
 
 * [C函式庫](c.md)
