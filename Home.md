@@ -15,3 +15,5 @@
 * [week7](week7.md)
 
 * [week9](week9.md)
+
+* [C函式庫](c.md)
