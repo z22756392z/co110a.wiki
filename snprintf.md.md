@@ -50,7 +50,7 @@ int mysnprintf (char* s, size_t n, const char * format, ... ){
             }
             case 'c':
             {
-                int arg = va_arg(ap,int);
+                int arg = va_arg(ap,int);//reason of using int https://stackoverflow.com/questions/28054194/char-type-in-va-arg
                 *buffer++ = arg;
                 n--;
                 len++;
